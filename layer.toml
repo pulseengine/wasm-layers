@@ -108,7 +108,7 @@ registry = "oci://ghcr.io/pulseengine/wasm-layers"
 [[tool]]
 name    = "wasm-tools"
 repo    = "bytecodealliance/wasm-tools"
-version = "v1.263.0"
+version = "v1.264.0"
 asset   = "wasm-tools-%V-%U.tar.gz"
 
 # A bare binary per platform, and the file is called `wac-cli` while the tool
@@ -193,10 +193,10 @@ exit     = "Removed by upstream adding attest-build-provenance, or by forking wr
 [[tool]]
 name    = "wit-bindgen"
 repo    = "bytecodealliance/wit-bindgen"
-version = "v0.63.0"
+version = "v0.64.0"
 asset   = "wit-bindgen-%V-%U.tar.gz"
 [tool.unverified]
-measured = "bytecodealliance/wit-bindgen v0.63.0 publishes no proof of origin this assembler accepts (measured 2026-10-21: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
+measured = "bytecodealliance/wit-bindgen v0.64.0 publishes no proof of origin this assembler accepts (measured 2026-12-03: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable, this layer freezes the digest, and generating bindings is the one step of the component-model toolchain nothing else performs."
 exit     = "Removed by upstream adding attest-build-provenance — one step, which its sibling wasm-tools already has — or by forking wit-bindgen into pulseengine and releasing it through a signed pipeline."
 
