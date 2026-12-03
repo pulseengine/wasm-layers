@@ -89,7 +89,14 @@
 # earlier in the same run, and the producer reads back what it writes.
 # Measured 2026-11-08: the v0.46.0 `plan` accepts this file with only the
 # version line changed.
-version = "v0.46.0"
+# v0.48.1, not v0.46.0: `varve verify` checks a store installed with
+# --platform for the platform it was installed for, and the producer scan
+# reports an upstream that has published only prereleases (prerelease_only)
+# instead of failing; the scan of this realm had failed on every run from
+# 2026-11-29. v0.47.0 and v0.48.0 were never pinned here. Measured
+# 2026-12-03: the v0.48.1 `plan` accepts this file with only the version
+# line changed.
+version = "v0.48.1"
 
 [realm]
 name    = "pulseengine-wasm"
