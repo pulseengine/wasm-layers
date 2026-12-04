@@ -115,7 +115,7 @@ registry = "oci://ghcr.io/pulseengine/wasm-layers"
 [[tool]]
 name    = "wasm-tools"
 repo    = "bytecodealliance/wasm-tools"
-version = "v1.263.0"
+version = "v1.264.0"
 asset   = "wasm-tools-%V-%U.tar.gz"
 
 # A bare binary per platform, and the file is called `wac-cli` while the tool
@@ -200,10 +200,10 @@ exit     = "Removed by upstream adding attest-build-provenance, or by forking wr
 [[tool]]
 name    = "wit-bindgen"
 repo    = "bytecodealliance/wit-bindgen"
-version = "v0.63.0"
+version = "v0.64.0"
 asset   = "wit-bindgen-%V-%U.tar.gz"
 [tool.unverified]
-measured = "bytecodealliance/wit-bindgen v0.63.0 publishes no proof of origin this assembler accepts (measured 2026-10-21: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
+measured = "bytecodealliance/wit-bindgen v0.64.0 publishes no proof of origin this assembler accepts (measured 2026-12-04: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable, this layer freezes the digest, and generating bindings is the one step of the component-model toolchain nothing else performs."
 exit     = "Removed by upstream adding attest-build-provenance — one step, which its sibling wasm-tools already has — or by forking wit-bindgen into pulseengine and releasing it through a signed pipeline."
 
@@ -266,156 +266,156 @@ asset   = "wasmtime-%R-%U.tar.xz"
 [[tool]]
 name    = "wasm-opt"
 repo    = "WebAssembly/binaryen"
-version = "133"
-release = "version_133"
+version = "134.a"
+release = "version_134.a"
 asset   = "binaryen-%R-%U.tar.gz"
 platforms = ["x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"]
 [tool.unverified]
-measured = "WebAssembly/binaryen version_133 publishes neither cosign-signed sums nor build provenance (measured 2026-10-02, re-measured 2026-10-07: no SHA256SUMS, .sig or .pem on the release, and `gh attestation verify` returns 404 for its assets, while the identical probe exits 0 for wasmtime v49.0.1 and wasm-tools v1.260.0 in the same run)."
+measured = "WebAssembly/binaryen version_134.a publishes no proof of origin this assembler accepts (measured 2026-12-04: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies all thirteen of these tools, so this is deliberately the same text for every one of them -- the opt-in is per RELEASE, and thirteen different reasons for one release would mean twelve of them were never checked. Note this is a DIFFERENT organisation from the bytecodealliance tools beside it, so the fork-and-sign route is a larger undertaking here."
 exit     = "Removed by upstream adding attest-build-provenance, or by dropping binaryen if no consumer of this realm needs it."
 
 [[tool]]
 name    = "wasm-as"
 repo    = "WebAssembly/binaryen"
-version = "133"
-release = "version_133"
+version = "134.a"
+release = "version_134.a"
 asset   = "binaryen-%R-%U.tar.gz"
 platforms = ["x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"]
 [tool.unverified]
-measured = "WebAssembly/binaryen version_133 publishes neither cosign-signed sums nor build provenance (measured 2026-10-02, re-measured 2026-10-07: no SHA256SUMS, .sig or .pem on the release, and `gh attestation verify` returns 404 for its assets, while the identical probe exits 0 for wasmtime v49.0.1 and wasm-tools v1.260.0 in the same run)."
+measured = "WebAssembly/binaryen version_134.a publishes no proof of origin this assembler accepts (measured 2026-12-04: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies all thirteen of these tools, so this is deliberately the same text for every one of them -- the opt-in is per RELEASE, and thirteen different reasons for one release would mean twelve of them were never checked. Note this is a DIFFERENT organisation from the bytecodealliance tools beside it, so the fork-and-sign route is a larger undertaking here."
 exit     = "Removed by upstream adding attest-build-provenance, or by dropping binaryen if no consumer of this realm needs it."
 
 [[tool]]
 name    = "wasm-dis"
 repo    = "WebAssembly/binaryen"
-version = "133"
-release = "version_133"
+version = "134.a"
+release = "version_134.a"
 asset   = "binaryen-%R-%U.tar.gz"
 platforms = ["x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"]
 [tool.unverified]
-measured = "WebAssembly/binaryen version_133 publishes neither cosign-signed sums nor build provenance (measured 2026-10-02, re-measured 2026-10-07: no SHA256SUMS, .sig or .pem on the release, and `gh attestation verify` returns 404 for its assets, while the identical probe exits 0 for wasmtime v49.0.1 and wasm-tools v1.260.0 in the same run)."
+measured = "WebAssembly/binaryen version_134.a publishes no proof of origin this assembler accepts (measured 2026-12-04: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies all thirteen of these tools, so this is deliberately the same text for every one of them -- the opt-in is per RELEASE, and thirteen different reasons for one release would mean twelve of them were never checked. Note this is a DIFFERENT organisation from the bytecodealliance tools beside it, so the fork-and-sign route is a larger undertaking here."
 exit     = "Removed by upstream adding attest-build-provenance, or by dropping binaryen if no consumer of this realm needs it."
 
 [[tool]]
 name    = "wasm-merge"
 repo    = "WebAssembly/binaryen"
-version = "133"
-release = "version_133"
+version = "134.a"
+release = "version_134.a"
 asset   = "binaryen-%R-%U.tar.gz"
 platforms = ["x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"]
 [tool.unverified]
-measured = "WebAssembly/binaryen version_133 publishes neither cosign-signed sums nor build provenance (measured 2026-10-02, re-measured 2026-10-07: no SHA256SUMS, .sig or .pem on the release, and `gh attestation verify` returns 404 for its assets, while the identical probe exits 0 for wasmtime v49.0.1 and wasm-tools v1.260.0 in the same run)."
+measured = "WebAssembly/binaryen version_134.a publishes no proof of origin this assembler accepts (measured 2026-12-04: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies all thirteen of these tools, so this is deliberately the same text for every one of them -- the opt-in is per RELEASE, and thirteen different reasons for one release would mean twelve of them were never checked. Note this is a DIFFERENT organisation from the bytecodealliance tools beside it, so the fork-and-sign route is a larger undertaking here."
 exit     = "Removed by upstream adding attest-build-provenance, or by dropping binaryen if no consumer of this realm needs it."
 
 [[tool]]
 name    = "wasm-metadce"
 repo    = "WebAssembly/binaryen"
-version = "133"
-release = "version_133"
+version = "134.a"
+release = "version_134.a"
 asset   = "binaryen-%R-%U.tar.gz"
 platforms = ["x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"]
 [tool.unverified]
-measured = "WebAssembly/binaryen version_133 publishes neither cosign-signed sums nor build provenance (measured 2026-10-02, re-measured 2026-10-07: no SHA256SUMS, .sig or .pem on the release, and `gh attestation verify` returns 404 for its assets, while the identical probe exits 0 for wasmtime v49.0.1 and wasm-tools v1.260.0 in the same run)."
+measured = "WebAssembly/binaryen version_134.a publishes no proof of origin this assembler accepts (measured 2026-12-04: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies all thirteen of these tools, so this is deliberately the same text for every one of them -- the opt-in is per RELEASE, and thirteen different reasons for one release would mean twelve of them were never checked. Note this is a DIFFERENT organisation from the bytecodealliance tools beside it, so the fork-and-sign route is a larger undertaking here."
 exit     = "Removed by upstream adding attest-build-provenance, or by dropping binaryen if no consumer of this realm needs it."
 
 [[tool]]
 name    = "wasm-reduce"
 repo    = "WebAssembly/binaryen"
-version = "133"
-release = "version_133"
+version = "134.a"
+release = "version_134.a"
 asset   = "binaryen-%R-%U.tar.gz"
 platforms = ["x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"]
 [tool.unverified]
-measured = "WebAssembly/binaryen version_133 publishes neither cosign-signed sums nor build provenance (measured 2026-10-02, re-measured 2026-10-07: no SHA256SUMS, .sig or .pem on the release, and `gh attestation verify` returns 404 for its assets, while the identical probe exits 0 for wasmtime v49.0.1 and wasm-tools v1.260.0 in the same run)."
+measured = "WebAssembly/binaryen version_134.a publishes no proof of origin this assembler accepts (measured 2026-12-04: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies all thirteen of these tools, so this is deliberately the same text for every one of them -- the opt-in is per RELEASE, and thirteen different reasons for one release would mean twelve of them were never checked. Note this is a DIFFERENT organisation from the bytecodealliance tools beside it, so the fork-and-sign route is a larger undertaking here."
 exit     = "Removed by upstream adding attest-build-provenance, or by dropping binaryen if no consumer of this realm needs it."
 
 [[tool]]
 name    = "wasm-shell"
 repo    = "WebAssembly/binaryen"
-version = "133"
-release = "version_133"
+version = "134.a"
+release = "version_134.a"
 asset   = "binaryen-%R-%U.tar.gz"
 platforms = ["x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"]
 [tool.unverified]
-measured = "WebAssembly/binaryen version_133 publishes neither cosign-signed sums nor build provenance (measured 2026-10-02, re-measured 2026-10-07: no SHA256SUMS, .sig or .pem on the release, and `gh attestation verify` returns 404 for its assets, while the identical probe exits 0 for wasmtime v49.0.1 and wasm-tools v1.260.0 in the same run)."
+measured = "WebAssembly/binaryen version_134.a publishes no proof of origin this assembler accepts (measured 2026-12-04: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies all thirteen of these tools, so this is deliberately the same text for every one of them -- the opt-in is per RELEASE, and thirteen different reasons for one release would mean twelve of them were never checked. Note this is a DIFFERENT organisation from the bytecodealliance tools beside it, so the fork-and-sign route is a larger undertaking here."
 exit     = "Removed by upstream adding attest-build-provenance, or by dropping binaryen if no consumer of this realm needs it."
 
 [[tool]]
 name    = "wasm-split"
 repo    = "WebAssembly/binaryen"
-version = "133"
-release = "version_133"
+version = "134.a"
+release = "version_134.a"
 asset   = "binaryen-%R-%U.tar.gz"
 platforms = ["x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"]
 [tool.unverified]
-measured = "WebAssembly/binaryen version_133 publishes neither cosign-signed sums nor build provenance (measured 2026-10-02, re-measured 2026-10-07: no SHA256SUMS, .sig or .pem on the release, and `gh attestation verify` returns 404 for its assets, while the identical probe exits 0 for wasmtime v49.0.1 and wasm-tools v1.260.0 in the same run)."
+measured = "WebAssembly/binaryen version_134.a publishes no proof of origin this assembler accepts (measured 2026-12-04: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies all thirteen of these tools, so this is deliberately the same text for every one of them -- the opt-in is per RELEASE, and thirteen different reasons for one release would mean twelve of them were never checked. Note this is a DIFFERENT organisation from the bytecodealliance tools beside it, so the fork-and-sign route is a larger undertaking here."
 exit     = "Removed by upstream adding attest-build-provenance, or by dropping binaryen if no consumer of this realm needs it."
 
 [[tool]]
 name    = "wasm-ctor-eval"
 repo    = "WebAssembly/binaryen"
-version = "133"
-release = "version_133"
+version = "134.a"
+release = "version_134.a"
 asset   = "binaryen-%R-%U.tar.gz"
 platforms = ["x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"]
 [tool.unverified]
-measured = "WebAssembly/binaryen version_133 publishes neither cosign-signed sums nor build provenance (measured 2026-10-02, re-measured 2026-10-07: no SHA256SUMS, .sig or .pem on the release, and `gh attestation verify` returns 404 for its assets, while the identical probe exits 0 for wasmtime v49.0.1 and wasm-tools v1.260.0 in the same run)."
+measured = "WebAssembly/binaryen version_134.a publishes no proof of origin this assembler accepts (measured 2026-12-04: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies all thirteen of these tools, so this is deliberately the same text for every one of them -- the opt-in is per RELEASE, and thirteen different reasons for one release would mean twelve of them were never checked. Note this is a DIFFERENT organisation from the bytecodealliance tools beside it, so the fork-and-sign route is a larger undertaking here."
 exit     = "Removed by upstream adding attest-build-provenance, or by dropping binaryen if no consumer of this realm needs it."
 
 [[tool]]
 name    = "wasm-emscripten-finalize"
 repo    = "WebAssembly/binaryen"
-version = "133"
-release = "version_133"
+version = "134.a"
+release = "version_134.a"
 asset   = "binaryen-%R-%U.tar.gz"
 platforms = ["x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"]
 [tool.unverified]
-measured = "WebAssembly/binaryen version_133 publishes neither cosign-signed sums nor build provenance (measured 2026-10-02, re-measured 2026-10-07: no SHA256SUMS, .sig or .pem on the release, and `gh attestation verify` returns 404 for its assets, while the identical probe exits 0 for wasmtime v49.0.1 and wasm-tools v1.260.0 in the same run)."
+measured = "WebAssembly/binaryen version_134.a publishes no proof of origin this assembler accepts (measured 2026-12-04: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies all thirteen of these tools, so this is deliberately the same text for every one of them -- the opt-in is per RELEASE, and thirteen different reasons for one release would mean twelve of them were never checked. Note this is a DIFFERENT organisation from the bytecodealliance tools beside it, so the fork-and-sign route is a larger undertaking here."
 exit     = "Removed by upstream adding attest-build-provenance, or by dropping binaryen if no consumer of this realm needs it."
 
 [[tool]]
 name    = "wasm-fuzz-lattices"
 repo    = "WebAssembly/binaryen"
-version = "133"
-release = "version_133"
+version = "134.a"
+release = "version_134.a"
 asset   = "binaryen-%R-%U.tar.gz"
 platforms = ["x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"]
 [tool.unverified]
-measured = "WebAssembly/binaryen version_133 publishes neither cosign-signed sums nor build provenance (measured 2026-10-02, re-measured 2026-10-07: no SHA256SUMS, .sig or .pem on the release, and `gh attestation verify` returns 404 for its assets, while the identical probe exits 0 for wasmtime v49.0.1 and wasm-tools v1.260.0 in the same run)."
+measured = "WebAssembly/binaryen version_134.a publishes no proof of origin this assembler accepts (measured 2026-12-04: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies all thirteen of these tools, so this is deliberately the same text for every one of them -- the opt-in is per RELEASE, and thirteen different reasons for one release would mean twelve of them were never checked. Note this is a DIFFERENT organisation from the bytecodealliance tools beside it, so the fork-and-sign route is a larger undertaking here."
 exit     = "Removed by upstream adding attest-build-provenance, or by dropping binaryen if no consumer of this realm needs it."
 
 [[tool]]
 name    = "wasm-fuzz-types"
 repo    = "WebAssembly/binaryen"
-version = "133"
-release = "version_133"
+version = "134.a"
+release = "version_134.a"
 asset   = "binaryen-%R-%U.tar.gz"
 platforms = ["x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"]
 [tool.unverified]
-measured = "WebAssembly/binaryen version_133 publishes neither cosign-signed sums nor build provenance (measured 2026-10-02, re-measured 2026-10-07: no SHA256SUMS, .sig or .pem on the release, and `gh attestation verify` returns 404 for its assets, while the identical probe exits 0 for wasmtime v49.0.1 and wasm-tools v1.260.0 in the same run)."
+measured = "WebAssembly/binaryen version_134.a publishes no proof of origin this assembler accepts (measured 2026-12-04: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies all thirteen of these tools, so this is deliberately the same text for every one of them -- the opt-in is per RELEASE, and thirteen different reasons for one release would mean twelve of them were never checked. Note this is a DIFFERENT organisation from the bytecodealliance tools beside it, so the fork-and-sign route is a larger undertaking here."
 exit     = "Removed by upstream adding attest-build-provenance, or by dropping binaryen if no consumer of this realm needs it."
 
 [[tool]]
 name    = "wasm2js"
 repo    = "WebAssembly/binaryen"
-version = "133"
-release = "version_133"
+version = "134.a"
+release = "version_134.a"
 asset   = "binaryen-%R-%U.tar.gz"
 platforms = ["x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"]
 [tool.unverified]
-measured = "WebAssembly/binaryen version_133 publishes neither cosign-signed sums nor build provenance (measured 2026-10-02, re-measured 2026-10-07: no SHA256SUMS, .sig or .pem on the release, and `gh attestation verify` returns 404 for its assets, while the identical probe exits 0 for wasmtime v49.0.1 and wasm-tools v1.260.0 in the same run)."
+measured = "WebAssembly/binaryen version_134.a publishes no proof of origin this assembler accepts (measured 2026-12-04: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies all thirteen of these tools, so this is deliberately the same text for every one of them -- the opt-in is per RELEASE, and thirteen different reasons for one release would mean twelve of them were never checked. Note this is a DIFFERENT organisation from the bytecodealliance tools beside it, so the fork-and-sign route is a larger undertaking here."
 exit     = "Removed by upstream adding attest-build-provenance, or by dropping binaryen if no consumer of this realm needs it."
 
