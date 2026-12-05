@@ -222,8 +222,12 @@ repo    = "bytecodealliance/wasmtime"
 # 49.0.3, all stated against layer 2026.10.0 in this realm's line-status.
 # (49.0.1 itself was the security release for GHSA-m63x-6p34-q65x and
 # GHSA-jqpg-j7w6-42pr, noticed six days late — pulseengine/varve#216.)
-version = "51.0.0"
-release = "v51.0.0"
+# 51.0.1: a SECURITY release. 51.0.0 is covered by 13 RustSec advisories
+# (RUSTSEC-2026-0633, -0634, -0636 to -0643, -0645, -0646, -0648), all fixed
+# in 51.0.1. The scanner proposed 48.0.11 instead (wasm-layers#73): GitHub's
+# "latest" was the last backport published (fixed in pulseengine/varve#428).
+version = "51.0.1"
+release = "v51.0.1"
 asset   = "wasmtime-%R-%U.tar.xz"
 
 # wasm-opt and friends. Upstream's version IS the tag's suffix (`version_133`
