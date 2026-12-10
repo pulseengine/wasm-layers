@@ -140,11 +140,11 @@ asset   = "wasm-tools-%V-%U.tar.gz"
 [[tool]]
 name    = "wac"
 repo    = "bytecodealliance/wac"
-version = "v0.12.0"
+version = "v0.12.1"
 binary  = "wac"
 layout  = "raw-per-platform"
 [tool.unverified]
-measured = "bytecodealliance/wac v0.12.0 publishes neither cosign-signed sums nor build provenance (re-measured 2026-10-02: the release carries five bare binaries and no SHA256SUMS, .sig or .pem, and `gh attestation verify` returns 404 for its assets while the identical probe exits 0 for wasm-tools v1.260.0)."
+measured = "bytecodealliance/wac v0.12.1 publishes no proof of origin this assembler accepts (measured 2026-12-10: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable, this layer freezes the digest, and the component-model toolchain is unusable without wac."
 exit     = "Removed by upstream adding attest-build-provenance — one step, which wasm-tools already has — or by forking wac into pulseengine and releasing it through a signed pipeline."
 [tool.asset-for]
@@ -226,8 +226,8 @@ repo    = "bytecodealliance/wasmtime"
 # (RUSTSEC-2026-0633, -0634, -0636 to -0643, -0645, -0646, -0648), all fixed
 # in 51.0.1. The scanner proposed 48.0.11 instead (wasm-layers#73): GitHub's
 # "latest" was the last backport published (fixed in pulseengine/varve#428).
-version = "51.0.1"
-release = "v51.0.1"
+version = "48.0.11"
+release = "v48.0.11"
 asset   = "wasmtime-%R-%U.tar.xz"
 
 # wasm-opt and friends. Upstream's version IS the tag's suffix (`version_133`
