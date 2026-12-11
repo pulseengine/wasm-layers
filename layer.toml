@@ -147,11 +147,11 @@ asset   = "wasm-tools-%V-%U.tar.gz"
 [[tool]]
 name    = "wac"
 repo    = "bytecodealliance/wac"
-version = "v0.12.0"
+version = "v0.12.1"
 binary  = "wac"
 layout  = "raw-per-platform"
 [tool.unverified]
-measured = "bytecodealliance/wac v0.12.0 publishes neither cosign-signed sums nor build provenance (re-measured 2026-10-02: the release carries five bare binaries and no SHA256SUMS, .sig or .pem, and `gh attestation verify` returns 404 for its assets while the identical probe exits 0 for wasm-tools v1.260.0)."
+measured = "bytecodealliance/wac v0.12.1 publishes no proof of origin this assembler accepts (measured 2026-12-11: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable, this layer freezes the digest, and the component-model toolchain is unusable without wac."
 exit     = "Removed by upstream adding attest-build-provenance — one step, which wasm-tools already has — or by forking wac into pulseengine and releasing it through a signed pipeline."
 [tool.asset-for]
