@@ -207,10 +207,10 @@ exit     = "Removed by upstream adding attest-build-provenance, or by forking wr
 [[tool]]
 name    = "wit-bindgen"
 repo    = "bytecodealliance/wit-bindgen"
-version = "v0.64.0"
+version = "v0.64.1"
 asset   = "wit-bindgen-%V-%U.tar.gz"
 [tool.unverified]
-measured = "bytecodealliance/wit-bindgen v0.64.0 publishes no proof of origin this assembler accepts (measured 2026-12-04: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
+measured = "bytecodealliance/wit-bindgen v0.64.1 publishes no proof of origin this assembler accepts (measured 2026-12-11: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
 accepted = "Accepted for the rolling channel only: the tag is immutable, this layer freezes the digest, and generating bindings is the one step of the component-model toolchain nothing else performs."
 exit     = "Removed by upstream adding attest-build-provenance — one step, which its sibling wasm-tools already has — or by forking wit-bindgen into pulseengine and releasing it through a signed pipeline."
 
