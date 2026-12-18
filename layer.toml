@@ -185,7 +185,7 @@ version = "v0.18.0"
 layout  = "raw-per-platform"
 [tool.unverified]
 measured = "bytecodealliance/wrpc v0.18.0 publishes no proof of origin this assembler accepts (measured 2026-10-23: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
-accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies both wit-bindgen-wrpc and wrpc-wasmtime, so this is deliberately the same text for both — the opt-in is per RELEASE, and two reasons for one release would mean one of them was never checked."
+accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest."
 exit     = "Removed by upstream adding attest-build-provenance, or by forking wrpc into pulseengine."
 [tool.asset-for]
 "aarch64-apple-darwin"      = "wit-bindgen-wrpc-aarch64-apple-darwin"
@@ -430,21 +430,10 @@ measured = "WebAssembly/binaryen version_134.a publishes no proof of origin this
 accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies all thirteen of these tools, so this is deliberately the same text for every one of them -- the opt-in is per RELEASE, and thirteen different reasons for one release would mean twelve of them were never checked. Note this is a DIFFERENT organisation from the bytecodealliance tools beside it, so the fork-and-sign route is a larger undertaking here."
 exit     = "Removed by upstream adding attest-build-provenance, or by dropping binaryen if no consumer of this realm needs it."
 
-[[tool]]
-name    = "wrpc-wasmtime"
-repo    = "bytecodealliance/wrpc"
-version = "v0.18.0"
-binary  = "wrpc-wasmtime"
-layout  = "raw-per-platform"
-[tool.unverified]
-measured = "bytecodealliance/wrpc v0.18.0 publishes no proof of origin this assembler accepts (measured 2026-10-23: the release carries no SHA256SUMS.txt and no cosign bundle, and no build provenance covering its assets)."
-accepted = "Accepted for the rolling channel only: the tag is immutable and this layer freezes the digest. One release supplies both wit-bindgen-wrpc and wrpc-wasmtime, so this is deliberately the same text for both — the opt-in is per RELEASE, and two reasons for one release would mean one of them was never checked."
-exit     = "Removed by upstream adding attest-build-provenance, or by forking wrpc into pulseengine."
-[tool.asset-for]
-"aarch64-apple-darwin"      = "wrpc-wasmtime-aarch64-apple-darwin"
-"x86_64-apple-darwin"       = "wrpc-wasmtime-x86_64-apple-darwin"
-"aarch64-unknown-linux-gnu" = "wrpc-wasmtime-aarch64-unknown-linux-musl"
-"x86_64-unknown-linux-gnu"  = "wrpc-wasmtime-x86_64-unknown-linux-musl"
+# wrpc-wasmtime is not carried (owner decision, 2026-12-18). wrpc v0.18.0 locks
+# wasmtime 50.0.0, which RUSTSEC-2026-0691, -0692 and -0693 cover, and wrpc has
+# no release with a patched wasmtime. Add it back when a stable wrpc release
+# locks wasmtime 51.0.2 or later. wit-bindgen-wrpc, from the same release, stays.
 
 # w2c2 translates a WebAssembly module to C (wasm -> C). Upstream
 # turbolent/w2c2 publishes no releases, so it is carried through the signed
