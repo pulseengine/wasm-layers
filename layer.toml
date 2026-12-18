@@ -233,8 +233,8 @@ repo    = "bytecodealliance/wasmtime"
 # (RUSTSEC-2026-0633, -0634, -0636 to -0643, -0645, -0646, -0648), all fixed
 # in 51.0.1. The scanner proposed 48.0.11 instead (wasm-layers#73): GitHub's
 # "latest" was the last backport published (fixed in pulseengine/varve#428).
-version = "51.0.1"
-release = "v51.0.1"
+version = "51.0.2"
+release = "v51.0.2"
 asset   = "wasmtime-%R-%U.tar.xz"
 
 # wasm-opt and friends. Upstream's version IS the tag's suffix (`version_133`
