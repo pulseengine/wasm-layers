@@ -1,7 +1,7 @@
 {
   "line": "2026.10",
-  "counter": 2,
-  "issued-at": "2026-10-15T05:00:00Z",
+  "counter": 10,
+  "issued-at": "2027-01-04T08:00:00Z",
   "support-until": "2026-11-08",
   "known-problems": [
     {
@@ -210,6 +210,56 @@
         "2026.10.0"
       ],
       "workaround": "None inside this layer. wasmtime 49.0.3 fixes it; move to the wasm-layers layer that carries 49.0.3 once it is published."
+    },
+    {
+      "id": "WASM-LAYERS-2026.10-WASMTIME-1",
+      "title": "wasmtime in this layer can let a crafted program out of its sandbox",
+      "severity": "critical",
+      "workaround": "use wasmtime 52.0.1 (in layer pulseengine-wasm 2026.12.9, https://github.com/bytecodealliance/wasmtime/releases/tag/v52.0.1). Until then run only programs that you trust. Compile again what you compiled with \"wasmtime compile\".",
+      "detection": "wasmtime 49.0.1: critical, because a crafted program can run code outside the sandbox: https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-wpp4-fx5c-2pjv https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-grwg-pjfq-cww7 https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-mghf-wjfp-p5xm (arm64 only) https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-32h6-97mm-8q3c\nOnly if you use the option: \"-C compiler=winch\" https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-pjcp-54pf-p75p, \"-W fuel\" https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-pv4f-cfmc-gph7, \"--dir\" on macOS https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-m9f7-9w4p-gv38.\nhigh, but only if one process runs programs of owners who don't trust each other, with explicit bounds checks: one could read the memory of another or of wasmtime itself: https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-2w65-gj86-pqc2\nwasmtime publishes more advisories for these versions: https://github.com/bytecodealliance/wasmtime/security/advisories",
+      "affected": [
+        "2026.10.0"
+      ]
+    },
+    {
+      "id": "WASM-LAYERS-2026.10-WASMTIME-2",
+      "title": "wasmtime in this layer can let a crafted program out of its sandbox",
+      "severity": "critical",
+      "workaround": "use wasmtime 52.0.1 (in layer pulseengine-wasm 2026.12.9, https://github.com/bytecodealliance/wasmtime/releases/tag/v52.0.1). Until then run only programs that you trust. Compile again what you compiled with \"wasmtime compile\".",
+      "detection": "wasmtime 49.0.3: critical, because a crafted program can run code outside the sandbox: https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-wpp4-fx5c-2pjv https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-grwg-pjfq-cww7 https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-mghf-wjfp-p5xm (arm64 only)\nOnly if you use the option: \"-C compiler=winch\" https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-pjcp-54pf-p75p, \"-W fuel\" https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-pv4f-cfmc-gph7.\nhigh, but only if one process runs programs of owners who don't trust each other, with explicit bounds checks: one could read the memory of another or of wasmtime itself: https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-2w65-gj86-pqc2\nwasmtime publishes more advisories for these versions: https://github.com/bytecodealliance/wasmtime/security/advisories",
+      "affected": [
+        "2026.10.1"
+      ]
+    },
+    {
+      "id": "WASM-LAYERS-2026.10-WASMTIME-3",
+      "title": "wasmtime in this layer can let a crafted program out of its sandbox",
+      "severity": "critical",
+      "workaround": "use wasmtime 52.0.1 (in layer pulseengine-wasm 2026.12.9, https://github.com/bytecodealliance/wasmtime/releases/tag/v52.0.1). Until then run only programs that you trust. Compile again what you compiled with \"wasmtime compile\".",
+      "detection": "wasmtime 50.0.0 to 50.0.1: critical, because a crafted program can run code outside the sandbox: https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-wpp4-fx5c-2pjv https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-grwg-pjfq-cww7\nOnly if you use the option: \"-C compiler=winch\" https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-pjcp-54pf-p75p, \"-W fuel\" https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-pv4f-cfmc-gph7.\nhigh, but only if one process runs programs of owners who don't trust each other, with explicit bounds checks: one could read the memory of another or of wasmtime itself: https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-2w65-gj86-pqc2\nwasmtime publishes more advisories for these versions: https://github.com/bytecodealliance/wasmtime/security/advisories",
+      "affected": [
+        "2026.10.2",
+        "2026.10.3",
+        "2026.10.4",
+        "2026.10.5",
+        "2026.10.6"
+      ]
+    },
+    {
+      "id": "WASM-LAYERS-2026.10-WRPC-WASMTIME",
+      "title": "wrpc-wasmtime in this layer has its own wasmtime built in, in a version with critical faults",
+      "severity": "critical",
+      "affected": [
+        "2026.10.0",
+        "2026.10.1",
+        "2026.10.2",
+        "2026.10.3",
+        "2026.10.4",
+        "2026.10.5",
+        "2026.10.6"
+      ],
+      "workaround": "Don't run programs that you don't trust with wrpc-wasmtime. There is no fixed version yet; newer layers no longer contain it (the first one is pulseengine-wasm 2026.12.7).",
+      "detection": "wrpc-wasmtime 0.17.0 (wasmtime 45.0.1), 0.18.0 (wasmtime 50.0.0): https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-wpp4-fx5c-2pjv https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-grwg-pjfq-cww7 https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-mghf-wjfp-p5xm (arm64 only)"
     }
   ]
 }
